@@ -1,0 +1,444 @@
+/* ============================
+   STYLE GLOBAL - Fichier CSS additionnel
+   ============================ */
+
+/* Scrollbar personnalisée */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color, #00a651);
+    border-radius: 5px;
+}
+
+/* Selection personnalisée */
+::selection {
+    background: var(--primary-color, #00a651);
+    color: white;
+}
+
+/* Links */
+a {
+    color: var(--primary-color, #00a651);
+}
+
+a:hover {
+    color: var(--secondary-color, #2d5016);
+}
+
+/* Utility classes */
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+.text-muted { color: var(--gray-color, #666); }
+.text-primary { color: var(--primary-color, #00a651); }
+
+.bg-primary { background-color: var(--primary-color, #00a651); color: white; }
+.bg-light { background-color: var(--light-color, #f5f5f5); }
+.bg-dark { background-color: var(--dark-color, #1a1a1a); color: white; }
+
+.shadow { box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); }
+.shadow-lg { box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15); }
+
+.rounded { border-radius: 4px; }
+.rounded-lg { border-radius: 10px; }
+
+/* Flexbox utilities */
+.flex { display: flex; }
+.flex-center { display: flex; justify-content: center; align-items: center; }
+.flex-between { display: flex; justify-content: space-between; align-items: center; }
+.flex-column { display: flex; flex-direction: column; }
+
+/* Grid utilities */
+.grid { display: grid; }
+
+/* Print styles */
+@media print {
+    .navbar, .footer, .hamburger, .cta {
+        display: none !important;
+    }
+    body {
+        background: white;
+    }
+}
+
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background: url("/images/");
+    background-color: #160d0d31;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: black;
+}
+
+section {
+    margin-right: 167px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(3px);
+    padding: 3%;
+    border-radius: 25px;
+    width: 80%;
+    height: 95%;
+    color: black;
+    margin-left: 50px;
+
+}
+
+section h1 {
+    color: white;
+    text-align: center;
+    box-sizing: none;
+}
+
+.username img {
+    position: absolute;
+    left: 76%;
+    top: 30%;
+
+}
+
+.motdepasse img {
+    position: absolute;
+    left: 76%;
+    top: 45%;
+    color: #fff;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 8px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding-right: 60px;
+    outline: #fff;
+
+}
+
+::placeholder {
+    color: #fff
+}
+
+.souvenir {
+    display: flex;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+#venir {
+    padding: 0;
+    margin: 0;
+    width: 10px;
+}
+
+.pass {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 6px;
+    font-weight: bold;
+    outline: none;
+    border: 29px;
+    border: 2px solid transparent;
+    margin-bottom: 10px;
+
+}
+
+.inscription {
+
+    text-align: center;
+    color: #fff;
+}
+
+.inscription p a {
+    color: #fff;
+}
+
+h2 {
+    color: #FFF;
+    font-weight: ;
+}
+/* wecome page */
+
+
+
+
+
+/* * {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+
+body {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+
+}
+
+header {
+    height: 100vh;
+    width: 100vw;
+    background-image: url(icon\ deux.jpeg);
+    background-size: cover;
+}
+
+
+
+.navbar {}
+
+.sousnavbar {
+   
+}
+
+.barun {
+    position: absolute;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    align-items: center;
+    box-sizing: border-box;
+    padding: 30px;
+    top: 10px;
+
+}
+
+.divtrois a {
+    margin: 100px;
+}
+
+
+
+
+
+.bardeux {
+    position: absolute;
+    margin: 15px;
+    top: 120px;
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    align-items: center;
+}
+
+.bardeux ul {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+}
+
+.st-augustin {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.5em;
+    color: whitesmoke;
+}
+
+.titre {
+    position: absolute;
+    top: 300px;
+    right: 90px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    color: whitesmoke;
+    font-family: sans-serif;
+    font-size: 1.3em;
+    background-color: black;
+}
+
+
+
+
+.texte {
+
+    position: absolute;
+    top: 500px;
+
+
+}
+
+.classe-essai {
+    border-radius: 25px;
+    background-color: aliceblue;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* .divun {
+    background-color: aqua;
+
+}
+
+.
+
+
+.divtrois {
+
+    background-color: brown;
+}
+
+
+
+/* .navbar {
+    position: absolute;
+    padding: 15px;
+    display: flex;
+    /* justify-content: space-between; */
+/* width: 100%;
+    align-items: center;
+}
+
+.navbar * {
+    color: whitesmoke;
+    padding-bottom: -300px;
+}
+
+.logo {
+    position: absolute;
+    top: -80px;
+    left: -130px;
+    font-size: 2em;
+    /* padding-bottom: -300px; */
+/* padding: 150px;
+} */
+*/
+/* .navbar .nav-links ul {
+    position: absolute;
+    right: -10px;
+    display: flex;
+    margin: 50px; */
+
+
+
+/* }
+
+.navbar .nav-links ul li {
+    margin-right: 50px;
+    margin: 20px;
+
+} */
+*/
+/* .navbar .nav-links ul li .active {
+    color: khaki;
+    font-weight: 600;
+}
+
+
+.navbar .menu-hamberger {
+    display: none;
+    width: 35px;
+    position: absolute;
+    right: 50px;
+}
+
+
+
+
+
+@media screen and (max-width: 900px) {
+    .navbar {
+        padding-bottom: 80%; */
+
+/* }
+
+    .navbar .menu-hamberger {
+        position: absolute;
+        top: 55px;
+        display: block;
+    }
+
+    .nav-links {
+        position: absolute;
+        background-color: rgba(247, 7, 7, 0.2);
+        width: 100%;
+        height: 200%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 79%;
+    } */
+
+/* 
+    .nav-links .mobile-menu {
+        margin-left: 0;
+        margin-left: -100px;
+    }
+
+
+    .nav-links ul {
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        margin-bottom: 500px;
+
+
+    }
+
+
+
+} */
+/* 
+.recherche {
+    position: absolute;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 200px;
+    top: 10px;
+    right: 30px;
+    /* background-color: whitesmoke; */
+/* 
+}
+
+.recherche ul {
+    display: flex;
+    justify-content: space-between;
+}
+
+.recherche ul li a {
+    margin: 30px;
+
+} */
+*/ */ */

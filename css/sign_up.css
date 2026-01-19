@@ -1,0 +1,117 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background: url(./../images/icon_deux.jpeg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+section {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(3px);
+    padding: 3%;
+    margin: 0%;
+    border-radius: 25px;
+    width: 141%;
+    height: 97%;
+    position: relative;
+    left: -24px;
+
+}
+
+section h1 {
+    color: white;
+    text-align: center;
+    box-sizing: none;
+}
+
+.username img {
+    position: absolute;
+    left: 76%;
+    top: 30%;
+
+}
+
+.motdepasse img {
+    position: absolute;
+    left: 76%;
+    top: 45%;
+    color: #fff;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 8px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding-right: 60px;
+    outline: #fff;
+
+}
+
+::placeholder {
+    color: #fff
+}
+
+.souvenir {
+    display: flex;
+    padding: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+#venir {
+    padding: 0;
+    margin: 0;
+    width: 10px;
+}
+
+.pass {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 6px;
+    font-weight: bold;
+    outline: none;
+    border: 29px;
+    border: 2px solid transparent;
+    margin-bottom: 10px;
+
+}
+
+.inscription {
+
+    text-align: center;
+    color: #fff;
+}
+
+.inscription p a {
+    color: #fff;
+}
+
+h2 {
+    color: #FFF;
+    font-weight: ;
+}

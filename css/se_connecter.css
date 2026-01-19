@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    background: url(../icon\ deux.jpeg);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+section {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(3px);
+    padding: 50px;
+    margin: 80px;
+    border-radius: 25px;
+
+}
+
+section h1 {
+    font-size: 50px;
+    color: white;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.username img {
+    position: absolute;
+    left: 76%;
+    top: 30%;
+
+}
+
+.motdepasse img {
+    position: absolute;
+    left: 76%;
+    top: 45%;
+    color: #fff;
+}
+
+input {
+    width: 100%;
+    margin-bottom: 20px;
+    border-radius: 25PX;
+    padding: 15px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding-right: 60px;
+    outline: #fff;
+
+}
+
+::placeholder {
+    color: #fff
+}
+
+.souvenir {
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 30px;
+    color: #fff;
+    margin-bottom: 25px;
+}
+
+#venir {
+    padding: 0;
+    margin: 0;
+    width: 10px;
+}
+
+.motdepasse {
+    margin-bottom: 15px;
+}
+
+.pass {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: 0.5s;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    font-weight: bold;
+    border-radius: 25px;
+    outline: none;
+    border: 0;
+    cursor: pointer;
+    border: 2px solid transparent;
+    margin-bottom: 15px;
+
+}
+
+.inscription {
+
+    text-align: center;
+    color: #fff;
+}
+
+.inscription p a {
+    color: #fff;
+}
+
+/* .inscription p {
+    display: flex;
+    justify-content: space-between;
+} */

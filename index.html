@@ -1,0 +1,292 @@
+<!-- <?php
+include("./config/database.php");
+
+$connexion = connectDB();
+
+
+
+?> -->
+
+
+<!DOCTYPE html>
+<html lang="fr">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description"
+            content="RecycHub Togo - Solution logistique durable pour la gestion des déchets plastiques et ménagers">
+        <meta name="keywords"
+            content="gestion déchets, recyclage, logistique durable, déchets plastiques, déchets ménagers">
+        <meta name="author" content="RecycHub Togo">
+        <title> RECYC-HUB TOGO - Gestion Durable des Déchets</title>
+        <link rel="stylesheet" href="./css/home_page.css">
+        <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"> -->
+    </head>
+
+    <body>
+        <!-- Navigation -->
+        <nav class="navbar">
+            <div class="navbar-container">
+                <div class="navbar-logo">
+                    <img src="../images/Logo RecycHub Togo fond.png" alt="RecycHub Togo Logo" class="logo">
+                    <span class="brand-name">RECYC-HUB TOGO</span>
+                </div>
+
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#accueil" class="nav-link">Accueil</a></li>
+                    <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                    <li class="nav-item dropdown">
+                        <a href="#dechets" class="nav-link">Déchets</a>
+                        <ul class="dropdown-menu">
+                            <li><a href="./connexion/dechets_plastiques.html">Déchets Plastiques</a></li>
+                            <li><a href="./connexion/dechets_menagers.html">Déchets Ménagers</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="#apropos" class="nav-link">À Propos</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                    <!-- <li class="nav-item"><a href="./connexion/inscription.html" class="btn-inscription">S'inscrire</a>
+                     </li> -->
+
+
+
+                    <li class="nav-item"><a href="./connexion/inscription.html" class="nav-link">S'inscrire</a></li>
+                </ul>
+
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <h1>RECYC-HUB TOGO</h1>
+                <p>La solution logistique, numérique pour la gestion inteligente et durable des déchets plastiques et
+                    menagers pour un avenir propre</p>
+                <div class="hero-buttons">
+                    <a href="./connexion/inscription.html" class="btn btn-primary">Commencer Maintenant</a>
+                    <a href="#apropos" class="btn btn-secondary">En Savoir Plus</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="hero-placeholder">
+                    <i class="fas fa-recycle"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services">
+            <div class="section-header">
+                <h2>Nos Services</h2>
+                <p>Avec RECYC-HUB rèvons d'un monde ou le déchets particulierement plastiques n'est pas un énnemis mais
+                    plutot une source de revenus suplementaires pour Tous</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-bottle"></i>
+                    </div>
+                    <h3>Gestion Déchets Plastiques</h3>
+                    <p>Nous vous débarasons de vous déchets plastiques et c'est pas tous ces déchets plastiques vous
+                        repporte de l'argent</p>
+                    <!-- <a href="./connexion/dechets_plastiques.html" class="service-link">Détails →</a> -->
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-trash"></i>
+                    </div>
+                    <h3>Gestion Déchets Ménagers</h3>
+                    <p> Avec RECYC-HUB déclarer vos déchets ménagers et nous vous en débarasons</p>
+                    <!-- <a href="./connexion/dechets_menagers.html" class="service-link">Détails →</a> -->
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3>Logistique Optimisée</h3>
+                    <p>Que se soit les déchetsq plastiques ou ménagers ne vous en faites nous venons les chercher depuis
+                        votre maison</p>
+                    <!-- <a href="#contact" class="service-link">Détails →</a> -->
+                </div>
+
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Suivi & Reporting</h3>
+                    <p>Avec notre tableaux de bord suivez en temps réel vos initiatives de durabilité</p>
+                    <!-- <a href="#contact" class="service-link">Détails →</a> -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Avantages Section -->
+        <section id="apropos" class="avantages">
+            <div class="section-header">
+                <h2>Pourquoi Choisir RECYC-HUB TOGO?</h2>
+            </div>
+
+            <div class="avantages-grid">
+                <div class="avantage-item">
+                    <div class="avantage-number">01</div>
+                    <h3>Expertise Locale</h3>
+                    <p>Connaissance profonde du contexte environnemental du Togo et de la région</p>
+                </div>
+                <div class="avantage-item">
+                    <div class="avantage-number">02</div>
+                    <h3>Technologie Moderne</h3>
+                    <p>Plateforme numérique avancée pour gestion optimale et traçabilité</p>
+                </div>
+                <div class="avantage-item">
+                    <div class="avantage-number">03</div>
+                    <h3>Impact Environnemental</h3>
+                    <p>Réduction de 40% de l'empreinte carbone dans les opérations de collecte</p>
+                </div>
+                <div class="avantage-item">
+                    <div class="avantage-number">04</div>
+                    <h3>Partenariats Durables</h3>
+                    <p>Collaborations avec les entreprises et communautés pour impact collectif</p>
+                </div>
+                <div class="avantage-item">
+                    <div class="avantage-number">05</div>
+                    <h3>Certifications Reconnues</h3>
+                    <p>Conformité aux normes
+                        internationales de gestion environnementale</p>
+                </div>
+                <div class="avantage-item">
+                    <div class="avantage-number">06</div>
+                    <h3>Support 24/7</h3>
+                    <p>Équipe dédiée pour assurer la continuité de vos opérations</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <!-- <section class="stats">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <h3 class="stat-number">5,000+</h3>
+                    <p>Tonnes de déchets traitées</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">150+</h3>
+                    <p>Clients actifs</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">98%</h3>
+                    <p>Satisfaction client</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="stat-number">40+</h3>
+                    <p>Emplois créés</p>
+                </div>
+
+            </div>
+        </section> -->
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <div class="section-header">
+                <h2>Nous Contacter</h2>
+                <p>Parlons de vos besoins en gestion des déchets</p>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Téléphone</h4>
+                            <p>+228 91 01 69 78</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>recychubtogo@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Adresse</h4>
+                            <p>Kaoyèlèlè,Kozah1,Kara Togo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Votre message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Envoyer</button>
+                </form>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <h2>Prêt à Transformer Vos déchets en argent</h2>
+            <p>Rejoignez des centaines de menagers qui font confiance à RECYC-HUB TOGO</p>
+            <a href="./connexion/inscription.html" class="btn btn-primary btn-large">S'inscrire Gratuitement</a>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>RECYC-HUB TOGO</h4>
+                    <p>Solutions innovantes pour une gestion durable des déchets</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Liens Utiles</h4>
+                    <ul>
+                        <li><a href="#accueil">Accueil</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#apropos">À Propos</a></li>
+                        <li><a href="./connexion/inscription.php">Inscription</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Politique</h4>
+                    <ul>
+                        <li><a href="#">Confidentialité</a></li>
+                        <li><a href="#">Conditions d'Utilisation</a></li>
+                        <li><a href="#">Mentions Légales</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 RECYC-HUB TOGO. Tous droits réservés.</p>
+            </div>
+        </footer>
+
+        <script src="./js/main.js"></script>
+    </body>
+
+</html>
